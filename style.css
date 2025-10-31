@@ -1,0 +1,47 @@
+body {
+    height: 100vh;
+    background-image: linear-gradient(to left bottom, #d4ba5b, #c4ac54, #b59f4d, #a69146, #97843f);
+}
+h1 {
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+h5 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;  
+
+}  
+table {
+    background-color: rgb(124, 68, 16); 
+    height: 70px;
+    width: 1800px;
+    text-align: right;
+    margin-left: 0px;
+    margin-right: 0px; /* Geser ke kanan */
+    border-collapse: collapse;
+    border-radius: 20px;
+    padding-right: 20px
+
+
+}
+a {
+    color: rgb(255, 255, 255);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-right: 100px;
+    height: 200px;
+    text-align: right;
+    
+}
+.kopirek {
+    color: white;
+    font-family: monospace;
+    font-size: larger;
+
+}
+h3 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+                                                                                                                                                                                             
